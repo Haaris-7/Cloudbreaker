@@ -1,5 +1,5 @@
 html[data-theme-id] {
-  background: linear-gradient(#0000008c 0 0), #000 var(--theme-background-image) center / max(1536px, 100vw) auto no-repeat fixed !important;
+  background: linear-gradient(#0000008c 0 0), #000 var(--theme-background-image) center / max(1536px, 100vw, 160vh) auto no-repeat fixed !important;
   image-rendering: pixelated;
   --background: transparent !important;
   --app-chrome-background: transparent !important;
