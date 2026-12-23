@@ -7,11 +7,27 @@ A dark T3 Code theme over a cloud-and-mountain photo. It comes in two versions, 
 | Cloudbreaker Evening | A darker sky and the easiest reading |
 | Cloudbreaker Bright | A lighter sky, with more of the photo showing |
 
-| Optional panel | What it restyles |
+**Evening**
+
+![T3 Code with Cloudbreaker Evening: a dark mountain sky behind a chat, with usage gauges on the right](docs/evening.jpg)
+
+**Bright**
+
+![The same chat with Cloudbreaker Bright, where the clouds are lighter](docs/bright.jpg)
+
+Menus, dialogs, settings and side panels are dark, see-through glass:
+
+![The command palette in Cloudbreaker Bright, with the mountains blurred behind it](docs/glass.jpg)
+
+## Optional panels
+
+| Panel | What it restyles |
 | --- | --- |
 | Usage | CPU, memory and disk as ring gauges |
 | Context | The context window bar, with tick marks |
 | Limits | Session and weekly limits as bars with a pace marker, amber when close and red when over |
+
+<img src="docs/panels.jpg" width="320" alt="Limits as bars, the context bar, and CPU, memory and disk as ring gauges">
 
 ## Install
 
