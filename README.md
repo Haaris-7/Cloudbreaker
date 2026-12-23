@@ -4,16 +4,16 @@ A dark T3 Code theme over a cloud-and-mountain photo. It comes in two versions, 
 
 | Version | Pick it for |
 | --- | --- |
-| Cloudbreaker Evening | A darker sky and the easiest reading |
 | Cloudbreaker Bright | A lighter sky, with more of the photo showing |
-
-**Evening**
-
-![T3 Code with Cloudbreaker Evening: a dark mountain sky behind a chat, with usage gauges on the right](docs/evening.jpg)
+| Cloudbreaker Evening | A darker sky and the easiest reading |
 
 **Bright**
 
-![The same chat with Cloudbreaker Bright, where the clouds are lighter](docs/bright.jpg)
+![T3 Code with Cloudbreaker Bright: light clouds and mountains behind a chat, with usage gauges on the right](docs/bright.jpg)
+
+**Evening**
+
+![The same chat with Cloudbreaker Evening, where the sky is darker](docs/evening.jpg)
 
 Menus, dialogs, settings and side panels are dark, see-through glass:
 
