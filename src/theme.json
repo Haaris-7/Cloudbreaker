@@ -1,5 +1,6 @@
 {
   "version": 1,
+  "name": "Cloudbreaker",
   "appearance": "dark",
   "canvas": "#000000",
   "accent": "#4e707f",
