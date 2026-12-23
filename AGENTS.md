@@ -1,20 +1,14 @@
 # Installing Cloudbreaker
 
-Follow these steps when someone asks you to install this theme. It takes two questions and one file copy. Nothing needs to be built, and it works the same on Windows, macOS and Linux.
+Follow these steps when someone asks you to install this theme. It takes one question and one file copy. Nothing needs to be built, and it works the same on Windows, macOS and Linux.
 
-## 1. Ask two questions
+Bright and Evening are one theme. Bright shows in light mode and Evening in dark mode, so don't ask which version they want.
 
-Ask both together, before you copy anything. Use your question tool if you have one, so the user can click instead of type. Use the wording below. Don't answer for them, and don't add more questions.
+## 1. Ask one question
 
-**Question 1. Which version of Cloudbreaker do you want?** (pick one)
+Ask it before you copy anything. Use your question tool if you have one, so the user can click instead of type. Use the wording below. Don't answer for them, and don't add more questions.
 
-| Option | Description |
-| --- | --- |
-| Evening | Darker sky. Easiest to read. |
-| Bright | Lighter sky, with more of the photo showing. |
-| Both | Installs both so you can switch. Starts on Evening. |
-
-**Question 2. Which panels should get the Cloudbreaker look?** (pick any)
+**Which panels should get the Cloudbreaker look?** (pick any)
 
 | Option | Description |
 | --- | --- |
@@ -23,7 +17,7 @@ Ask both together, before you copy anything. Use your question tool if you have 
 | Limits | Session and weekly limits as bars, with a pace marker. |
 | None | Keep T3 Code's own panels. |
 
-If they already answered one of these when they asked for the install, ask only the other one. If your question tool can't take several answers, ask in a normal message and let them reply in their own words, such as "both, all of them".
+If they already answered it when they asked for the install, skip the question. If your question tool can't take several answers, ask in a normal message and let them reply in their own words, such as "usage and limits".
 
 ## 2. Find the themes folder
 
@@ -36,7 +30,7 @@ Install on the machine that runs T3 Code's server. When you run inside T3 Code, 
 
 If you don't have this repo yet, clone it to a temporary folder and delete that folder at the end.
 
-Pick the folder that matches their answer to question 2:
+Pick the folder that matches their answer:
 
 | They picked | Folder |
 | --- | --- |
@@ -49,54 +43,50 @@ Pick the folder that matches their answer to question 2:
 | Limits | `limits` |
 | None | `none` |
 
-Each version needs two files, side by side in the themes folder: its `.json` from the folder above, and its `.png` from `themes/`. Keep the file names as they are.
+The theme needs two files, side by side in the themes folder: its `cloudbreaker.json` from the folder above, and `cloudbreaker.png` from `themes/`. Keep the file names as they are.
 
-Run one of these from the root of this repo. Set the folder, the versions and the themes folder first.
+Only one Cloudbreaker can be installed at a time, so the new files replace whatever Cloudbreaker was there before. Before copying, delete any of these that exist in the themes folder, and tell the user which ones you removed: `cloudbreaker-bright.json`, `cloudbreaker-bright.png`, `cloudbreaker-evening.json`, `cloudbreaker-evening.png` (from earlier versions), and `cloudbreaker.jpg` (the smooth background).
+
+Run one of these from the root of this repo. Set the folder and the themes folder first.
 
 macOS, Linux or WSL:
 
 ```sh
 panels="all"
-versions="evening bright"
 dest="$HOME/.t3/userdata/themes"
 mkdir -p "$dest"
-for v in $versions; do
-  cp "themes/$panels/cloudbreaker-$v.json" "themes/cloudbreaker-$v.png" "$dest/"
-done
+cp "themes/$panels/cloudbreaker.json" themes/cloudbreaker.png "$dest/"
 ```
 
 Windows PowerShell:
 
 ```powershell
 $panels = "all"
-$versions = "evening", "bright"
 $dest = "$HOME\.t3\userdata\themes"
 New-Item -ItemType Directory -Force $dest | Out-Null
-foreach ($v in $versions) {
-  Copy-Item "themes\$panels\cloudbreaker-$v.json", "themes\cloudbreaker-$v.png" $dest -Force
-}
+Copy-Item "themes\$panels\cloudbreaker.json", "themes\cloudbreaker.png" $dest -Force
 ```
 
 Leave every other file in that folder alone.
 
 ## 4. Turn it on
 
-Use `cloudbreaker-evening` for Evening or Both, and `cloudbreaker-bright` for Bright.
+The theme id is `cloudbreaker`.
 
-- With the `t3_theme_set` tool: call it with that name as `themeId`, and nothing else.
-- Without it: ask the user to pick the theme in **Settings → Appearance**.
+- With the `t3_theme_set` tool: call it with `themeId` set to `cloudbreaker`, and nothing else.
+- Without it: ask the user to pick Cloudbreaker in **Settings → Appearance**.
 
-If you have `t3_theme_read`, call it again. The theme should be `current`, and each version you installed should be listed with `hasBackground: true`. If that is false, the `.png` is missing or renamed.
+If you have `t3_theme_read`, call it again. The theme should be `current` and listed with `hasBackground: true`. If that is false, the `.png` is missing or renamed.
 
 ## 5. Tell the user
 
 Keep it short:
 
-- Which version is on, and which panels were restyled.
+- That Cloudbreaker is on, and which panels were restyled.
+- Bright shows in light mode and Evening in dark mode. If they want a different mode for it, they can change that in **Settings → Appearance**.
 - If they picked any panels: T3 Code hides these by default. To show them, open a thread, right-click the thread details card, and tick **Machine load** (Usage), **Context window** (Context) or **Usage limits** (Limits).
-- If they installed both: switch in **Settings → Appearance**.
 - If they use the desktop app on another computer: pick the theme there too, in **Settings → Appearance**. The mobile app doesn't use themes.
-- They can ask you to change version or panels at any time.
+- They can ask you to change panels at any time.
 
 ## Changing or updating later
 
@@ -104,4 +94,4 @@ Copy the files again from the folder they want. The names are the same, so the n
 
 # Editing the theme
 
-Edit the files in `src/`, then run `python3 tools/build.py`. Don't edit the Bright and Evening files in `themes/` by hand, because the build overwrites them.
+Edit the files in `src/`, then run `python3 tools/build.py`. Don't edit the files in `themes/` by hand, because the build overwrites them.
