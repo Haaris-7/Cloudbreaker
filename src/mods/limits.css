@@ -1,0 +1,153 @@
+button.bg-muted.rounded-md.h-5,
+.absolute.inset-x-0.rounded-full.bg-muted {
+  --color-muted: #ffffff17 !important;
+}
+.absolute.inset-y-0.left-0.overflow-hidden.rounded-md > .absolute.inset-0.opacity-35 {
+  background-color: #4e707f !important;
+  opacity: 0.9 !important;
+}
+.absolute.inset-0.overflow-hidden.rounded-md .absolute.inset-y-0.right-0.opacity-20 {
+  background-image: repeating-linear-gradient(135deg, transparent 0 1px, #7896a3 1px 2px, transparent 2px 50%) !important;
+  opacity: 0.55 !important;
+}
+.absolute.inset-y-1\.5.left-0.rounded-full {
+  background-color: #7896a3 !important;
+}
+.relative.hidden.h-full.min-w-0.overflow-hidden.rounded-md.px-2 {
+  text-shadow: 0 1px 2px #000000b3;
+}
+
+:has(> span.pointer-events-none.absolute.inset-0.overflow-hidden[class*="-z-10"]) {
+  align-items: flex-start !important;
+  background: #ffffff0a !important;
+  box-shadow: inset 0 0 0 1px #ffffff0d !important;
+  padding: 7px 10px 21px !important;
+  min-height: 44px !important;
+  transition: background-color 120ms ease-out;
+}
+:has(> span.pointer-events-none.absolute.inset-0.overflow-hidden[class*="-z-10"]):hover,
+:has(> span.pointer-events-none.absolute.inset-0.overflow-hidden[class*="-z-10"])[data-popup-open] {
+  background: #ffffff12 !important;
+}
+:has(> span.pointer-events-none.absolute.inset-0.overflow-hidden[class*="-z-10"]):active {
+  background: #ffffff17 !important;
+}
+:has(> span.pointer-events-none.absolute.inset-0.overflow-hidden[class*="-z-10"]):focus-visible {
+  outline: 2px solid #7896a3 !important;
+  outline-offset: -2px;
+}
+:has(> span.pointer-events-none.absolute.inset-0.overflow-hidden[class*="-z-10"]) > span.wrap-anywhere {
+  font-size: 11.5px;
+  color: #f5f5f5b3;
+  overflow-wrap: break-word !important;
+}
+:has(> span.pointer-events-none.absolute.inset-0.overflow-hidden[class*="-z-10"]) > span.tabular-nums {
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  color: #f5f5f5;
+}
+span.pointer-events-none.absolute.inset-0.overflow-hidden[class*="-z-10"] {
+  inset: auto 10px 12px 10px !important;
+  height: 5px !important;
+  z-index: 0 !important;
+  border-radius: 999px !important;
+  background: #ffffff17 !important;
+  overflow: visible !important;
+}
+span.pointer-events-none.absolute.inset-0.overflow-hidden[class*="-z-10"]::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(100% + 3px);
+  height: 3px;
+  background: linear-gradient(90deg, #ffffff38 0 1px, transparent 0 calc(25% - 0.5px), #ffffff38 0 calc(25% + 0.5px), transparent 0 calc(50% - 0.5px), #ffffff59 0 calc(50% + 0.5px), transparent 0 calc(75% - 0.5px), #ffffff38 0 calc(75% + 0.5px), transparent 0 calc(100% - 1px), #ffffff38 0);
+  pointer-events: none;
+}
+span.pointer-events-none.absolute.inset-0.overflow-hidden[class*="-z-10"] > span.absolute.inset-y-0.start-0 {
+  max-width: 100%;
+  border-radius: 999px !important;
+  background: linear-gradient(90deg, #7896a3, #c3d3da) !important;
+  box-shadow: 0 0 10px -2px #c3d3da80, inset 0 1px 0 #ffffff40;
+}
+span.pointer-events-none.absolute.inset-0.overflow-hidden[class*="-z-10"] > span.absolute.inset-y-0.start-0[class*="bg-warning"] {
+  background: linear-gradient(90deg, #f5a524b3, #f5a524) !important;
+  box-shadow: 0 0 10px -2px #f5a52499, inset 0 1px 0 #ffffff40;
+}
+span.pointer-events-none.absolute.inset-0.overflow-hidden[class*="-z-10"] > span.absolute.inset-y-0.start-0[class*="bg-error"] {
+  background: linear-gradient(90deg, #f2555ab3, #f2555a) !important;
+  box-shadow: 0 0 10px -2px #f2555a99, inset 0 1px 0 #ffffff40;
+}
+span.pointer-events-none.absolute.inset-0.overflow-hidden[class*="-z-10"] > span.absolute.inset-y-0.w-px {
+  top: -4px !important;
+  bottom: auto !important;
+  height: 13px !important;
+  width: 2px !important;
+  border: 0 !important;
+  background: #f5f5f5 !important;
+  border-radius: 1px !important;
+  box-shadow: 0 0 0 1.5px #000000b3;
+  z-index: 1;
+  translate: -50% 0;
+}
+:has(> span.pointer-events-none.absolute.inset-0.overflow-hidden[class*="-z-10"]):has(span.absolute.inset-y-0.start-0[class*="bg-error"]) > span.tabular-nums {
+  color: #ff9a9d;
+}
+:has(> span.pointer-events-none.absolute.inset-0.overflow-hidden[class*="-z-10"]):has(span.absolute.inset-y-0.start-0[class*="bg-warning"]) > span.tabular-nums {
+  color: #f5a524;
+}
+
+[class*="minmax(3rem,1fr)"]:not([data-thread-details-block-id="context"] *) > :has(> span.relative.rounded-full[class*="h-[3px]"]) {
+  height: 30px !important;
+  padding-bottom: 4px !important;
+}
+[class*="minmax(3rem,1fr)"]:not([data-thread-details-block-id="context"] *) > :has(> span.relative.rounded-full[class*="h-[3px]"]) > span.truncate {
+  color: #f5f5f5b3 !important;
+}
+[class*="minmax(3rem,1fr)"]:not([data-thread-details-block-id="context"] *) > * > span.relative.rounded-full[class*="h-[3px]"] {
+  height: 5px !important;
+  border-radius: 999px !important;
+  background: #ffffff17 !important;
+  overflow: visible !important;
+}
+[class*="minmax(3rem,1fr)"]:not([data-thread-details-block-id="context"] *) > * > span.relative.rounded-full[class*="h-[3px]"]::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(100% + 3px);
+  height: 3px;
+  background: linear-gradient(90deg, #ffffff38 0 1px, transparent 0 calc(25% - 0.5px), #ffffff38 0 calc(25% + 0.5px), transparent 0 calc(50% - 0.5px), #ffffff59 0 calc(50% + 0.5px), transparent 0 calc(75% - 0.5px), #ffffff38 0 calc(75% + 0.5px), transparent 0 calc(100% - 1px), #ffffff38 0);
+  pointer-events: none;
+}
+[class*="minmax(3rem,1fr)"]:not([data-thread-details-block-id="context"] *) > * > span.relative.rounded-full[class*="h-[3px]"] > span.absolute.inset-y-0.left-0 {
+  max-width: 100%;
+  border-radius: 999px !important;
+  background: linear-gradient(90deg, #7896a3, #c3d3da) !important;
+  box-shadow: 0 0 10px -2px #c3d3da80, inset 0 1px 0 #ffffff40;
+}
+[class*="minmax(3rem,1fr)"]:not([data-thread-details-block-id="context"] *) > * > span.relative.rounded-full[class*="h-[3px]"] > span.absolute.inset-y-0.left-0[class*="bg-warning"] {
+  background: linear-gradient(90deg, #f5a524b3, #f5a524) !important;
+  box-shadow: 0 0 10px -2px #f5a52499, inset 0 1px 0 #ffffff40;
+}
+[class*="minmax(3rem,1fr)"]:not([data-thread-details-block-id="context"] *) > * > span.relative.rounded-full[class*="h-[3px]"] > span.absolute.inset-y-0.left-0[class*="bg-error"] {
+  background: linear-gradient(90deg, #f2555ab3, #f2555a) !important;
+  box-shadow: 0 0 10px -2px #f2555a99, inset 0 1px 0 #ffffff40;
+}
+[class*="minmax(3rem,1fr)"]:not([data-thread-details-block-id="context"] *) > * > span.relative.rounded-full[class*="h-[3px]"] > span[class*="-top-[3px]"] {
+  top: -4px !important;
+  bottom: auto !important;
+  height: 13px !important;
+  width: 2px !important;
+  border: 0 !important;
+  background: #f5f5f5 !important;
+  border-radius: 1px !important;
+  box-shadow: 0 0 0 1.5px #000000b3;
+  z-index: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :has(> span.pointer-events-none.absolute.inset-0.overflow-hidden[class*="-z-10"]) {
+    transition: none;
+  }
+}

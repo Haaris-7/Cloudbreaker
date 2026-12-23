@@ -1,0 +1,48 @@
+[data-thread-details-block-id="context"] [class*="minmax(3rem,1fr)"] > :has(> span.relative.rounded-full[class*="h-[3px]"]) {
+  height: 30px !important;
+  padding-bottom: 4px !important;
+}
+[data-thread-details-block-id="context"] [class*="minmax(3rem,1fr)"] > :has(> span.relative.rounded-full[class*="h-[3px]"]) > span.truncate {
+  color: #f5f5f5b3 !important;
+}
+[data-thread-details-block-id="context"] [class*="minmax(3rem,1fr)"] > * > span.relative.rounded-full[class*="h-[3px]"] {
+  height: 5px !important;
+  border-radius: 999px !important;
+  background: #ffffff17 !important;
+  overflow: visible !important;
+}
+[data-thread-details-block-id="context"] [class*="minmax(3rem,1fr)"] > * > span.relative.rounded-full[class*="h-[3px]"]::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(100% + 3px);
+  height: 3px;
+  background: linear-gradient(90deg, #ffffff38 0 1px, transparent 0 calc(25% - 0.5px), #ffffff38 0 calc(25% + 0.5px), transparent 0 calc(50% - 0.5px), #ffffff59 0 calc(50% + 0.5px), transparent 0 calc(75% - 0.5px), #ffffff38 0 calc(75% + 0.5px), transparent 0 calc(100% - 1px), #ffffff38 0);
+  pointer-events: none;
+}
+[data-thread-details-block-id="context"] [class*="minmax(3rem,1fr)"] > * > span.relative.rounded-full[class*="h-[3px]"] > span.absolute.inset-y-0.left-0 {
+  max-width: 100%;
+  border-radius: 999px !important;
+  background: linear-gradient(90deg, #7896a3, #c3d3da) !important;
+  box-shadow: 0 0 10px -2px #c3d3da80, inset 0 1px 0 #ffffff40;
+}
+[data-thread-details-block-id="context"] [class*="minmax(3rem,1fr)"] > * > span.relative.rounded-full[class*="h-[3px]"] > span.absolute.inset-y-0.left-0[class*="bg-warning"] {
+  background: linear-gradient(90deg, #f5a524b3, #f5a524) !important;
+  box-shadow: 0 0 10px -2px #f5a52499, inset 0 1px 0 #ffffff40;
+}
+[data-thread-details-block-id="context"] [class*="minmax(3rem,1fr)"] > * > span.relative.rounded-full[class*="h-[3px]"] > span.absolute.inset-y-0.left-0[class*="bg-error"] {
+  background: linear-gradient(90deg, #f2555ab3, #f2555a) !important;
+  box-shadow: 0 0 10px -2px #f2555a99, inset 0 1px 0 #ffffff40;
+}
+[data-thread-details-block-id="context"] [class*="minmax(3rem,1fr)"] > * > span.relative.rounded-full[class*="h-[3px]"] > span[class*="-top-[3px]"] {
+  top: -4px !important;
+  bottom: auto !important;
+  height: 13px !important;
+  width: 2px !important;
+  border: 0 !important;
+  background: #f5f5f5 !important;
+  border-radius: 1px !important;
+  box-shadow: 0 0 0 1.5px #000000b3;
+  z-index: 1;
+}

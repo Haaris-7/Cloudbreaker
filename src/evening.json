@@ -1,0 +1,10 @@
+{
+  "name": "Cloudbreaker Evening",
+  "colors": {
+    "mutedForeground": "#b1b6b8",
+    "placeholder": "#b1b6b8",
+    "secondaryLabel": "#b1b6b8",
+    "iconMuted": "#b1b6b8",
+    "sidebarMutedForeground": "#b1b6b8"
+  }
+}

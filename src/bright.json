@@ -1,0 +1,10 @@
+{
+  "name": "Cloudbreaker Bright",
+  "colors": {
+    "mutedForeground": "#cbd0d2",
+    "placeholder": "#cbd0d2",
+    "secondaryLabel": "#cbd0d2",
+    "iconMuted": "#cbd0d2",
+    "sidebarMutedForeground": "#cbd0d2"
+  }
+}
